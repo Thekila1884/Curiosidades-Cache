@@ -1,6 +1,6 @@
 # Curiosidades Cache — sitio web
 
-Sitio estático (HTML + CSS + JavaScript). No necesita instalación ni servidor especial.
+Sitio estático (HTML + CSS + JavaScript). No carga scripts ni fuentes de terceros; WhatsApp solo se abre cuando la persona decide cotizar.
 
 ## Cómo abrirlo en VS Code
 1. Abre esta carpeta con *File > Open Folder*.
@@ -15,7 +15,7 @@ Sitio estático (HTML + CSS + JavaScript). No necesita instalación ni servidor 
 - **Fondo animado:** `network.js` (cantidad de nodos, distancia de reacción `R`, colores).
 
 ## Publicarlo
-Sube juntos `index.html`, `styles.css`, `main.js`, `network.js` y `favicon.svg` a Netlify, Vercel, GitHub Pages o a tu hosting. El ZIP de distribución incluye esos archivos. Las librerías (GSAP, Lenis) y la fuente cargan desde CDN, así que se necesita internet.
+Sube juntos `index.html`, `styles.css`, `main.js`, `network.js` y `favicon.svg` a Netlify, Vercel, GitHub Pages o a tu hosting. El ZIP de distribución incluye esos archivos. El sitio no integra analítica, recopilación remota ni envío automático de formularios. Solo al enviar el formulario se prepara un mensaje en WhatsApp para que la persona lo revise y confirme desde esa aplicación.
 
 ## Para seguir mejorándolo
 Añade fotos propias de instalaciones y reseñas autorizadas de clientes cuando estén disponibles. No se muestran testimonios ni cifras sin verificar.
